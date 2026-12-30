@@ -1,0 +1,20 @@
+{
+  "name": "ohhyeongeun-master-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public static research, Zenodo DOI, open-source repository, and upstream PR dashboard for Hyeon-Geun Oh",
+  "license": "MIT",
+  "author": "Hyeon-Geun Oh (ohhyeongeun)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ohhyeongeun/ohhyeongeun-master-dashboard.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "lint:html": "node scripts/validate-html.cjs",
+    "test": "node --test tests/dashboard.test.cjs",
+    "check": "npm run lint:html && npm test"
+  }
+}
